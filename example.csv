@@ -1,0 +1,7 @@
+print,Hello World!
+#This is a comment
+var,x=string
+var,intro=Hello World!
+print,World is world, trust
+print,Why is "$intro" used?
+print,"$intro" is a $x
